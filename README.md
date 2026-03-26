@@ -10,11 +10,11 @@ The scripts inspect the Linux system, analyze VLC‑related packages and directo
 
 | Script | Purpose |
 | --- | --- |
-| `system_info.sh` | Prints OS, kernel, user, uptime, and date. States that the software under audit is **VLC Media Player (GPL‑2.0 + LGPL‑2.1)**. |
-| `vlc_package_inspector.sh` | Detects if VLC is installed via `apt`/`rpm`, prints package info, and explains the GPL‑LGPL hybrid model. |
-| `disk_permission_auditor.sh` | Checks permissions, owner, and disk usage of key directories including `/usr/bin/vlc`, `/usr/lib/libvlc*`, `/usr/share/vlc`. |
-| `log_file_analyzer.sh` | Reads a log file line‑by‑line, counts lines matching a keyword (default: `error`), and prints the last matching lines. Useful for VLC‑related logs. |
-| `manigfesto_generator.sh` | Interactive script that generates a personal **open‑source manifesto** about VLC, freedom, and privacy‑respecting software. Saves to `manifesto_$USER.txt`. |
+| `script1.sh` | Prints OS, kernel, user, uptime, and date. States that the software under audit is **VLC Media Player (GPL‑2.0 + LGPL‑2.1)**. |
+| `script2.sh` | Detects if VLC is installed via `apt`/`rpm`, prints package info, and explains the GPL‑LGPL hybrid model. |
+| `script3.sh` | Checks permissions, owner, and disk usage of key directories including `/usr/bin/vlc`, `/usr/lib/libvlc*`, `/usr/share/vlc`. |
+| `script4.sh` | Reads a log file line‑by‑line, counts lines matching a keyword (default: `error`), and prints the last matching lines. Useful for VLC‑related logs. |
+| `script5.sh` | Interactive script that generates a personal **open‑source manifesto** about VLC, freedom, and privacy‑respecting software. Saves to `manifesto_$USER.txt`. |
 
 ---
 
@@ -29,14 +29,14 @@ The scripts inspect the Linux system, analyze VLC‑related packages and directo
 2. **Run each script:**
 
    ```bash
-   ./system_info.sh
-   ./vlc_package_inspector.sh
-   ./disk_permission_auditor.sh
-   ./log_file_analyzer.sh path/to/logfile.txt [keyword]
-   ./manigfesto_generator.sh
+   ./script1.sh
+   ./script2.sh
+   ./script3.sh
+   ./script4.sh path/to/logfile.txt [keyword]
+   ./script5.sh
    ```
 
-   For `log_file_analyzer.sh`, replace `path/to/logfile.txt` with an actual log file path and optionally give a keyword (default is `error`).
+   For `script4.sh`, replace `path/to/logfile.txt` with an actual log file path and optionally give a keyword (default is `error`).
 
 ---
 
